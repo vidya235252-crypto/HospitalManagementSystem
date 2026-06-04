@@ -185,21 +185,4 @@ Every protected page checks for a valid `HttpSession`. If you're not logged in, 
 
 ---
 
-##  Contributing
 
-This is a college mini project so the scope is intentionally limited — but feel free to fork it and extend it. Some ideas:
-
-- Edit / delete records
-- Patient login portal
-- PDF report export
-- Spring Boot migration
-
----
-
-##  License
-
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
-*Built with and way too many Tomcat restarts.*

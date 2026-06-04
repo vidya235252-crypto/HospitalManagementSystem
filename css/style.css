@@ -1,0 +1,385 @@
+/* =============================================
+   HOSPITAL MANAGEMENT SYSTEM - STYLESHEET
+   Blue Hospital Theme
+   ============================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+:root {
+    --primary:      #1a73e8;
+    --primary-dark: #1557b0;
+    --secondary:    #0d47a1;
+    --accent:       #00bcd4;
+    --success:      #2e7d32;
+    --danger:       #c62828;
+    --bg:           #f0f4ff;
+    --card-bg:      #ffffff;
+    --text:         #1e2a3a;
+    --muted:        #6b7a99;
+    --border:       #d0d9f0;
+    --navbar-h:     64px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+/* ---- NAVBAR ---- */
+.hms-navbar {
+    background: linear-gradient(135deg, var(--secondary) 0%, var(--primary) 100%);
+    height: var(--navbar-h);
+    display: flex;
+    align-items: center;
+    padding: 0 2rem;
+    box-shadow: 0 2px 12px rgba(26,115,232,.35);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.hms-navbar .brand {
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    color: #fff;
+    font-size: 1.3rem;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: -.3px;
+}
+
+.hms-navbar .brand span {
+    color: #90caf9;
+}
+
+.hms-navbar .nav-links {
+    display: flex;
+    align-items: center;
+    gap: .25rem;
+    margin-left: auto;
+    list-style: none;
+}
+
+.hms-navbar .nav-links a {
+    color: rgba(255,255,255,.85);
+    text-decoration: none;
+    font-size: .875rem;
+    font-weight: 600;
+    padding: .45rem .9rem;
+    border-radius: 8px;
+    transition: background .2s, color .2s;
+}
+
+.hms-navbar .nav-links a:hover {
+    background: rgba(255,255,255,.18);
+    color: #fff;
+}
+
+.hms-navbar .nav-links a.logout-btn {
+    background: rgba(198,40,40,.25);
+    color: #ffcdd2;
+    margin-left: .5rem;
+}
+
+.hms-navbar .nav-links a.logout-btn:hover {
+    background: #c62828;
+    color: #fff;
+}
+
+/* ---- PAGE WRAPPER ---- */
+.page-wrapper {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1.25rem;
+}
+
+/* ---- PAGE HEADER ---- */
+.page-header {
+    margin-bottom: 1.75rem;
+}
+
+.page-header h2 {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: var(--secondary);
+}
+
+.page-header p {
+    color: var(--muted);
+    font-size: .9rem;
+    margin-top: .2rem;
+}
+
+/* ---- CARD ---- */
+.hms-card {
+    background: var(--card-bg);
+    border-radius: 14px;
+    box-shadow: 0 2px 18px rgba(26,115,232,.1);
+    padding: 2rem;
+    border: 1px solid var(--border);
+}
+
+/* ---- DASHBOARD STATS ---- */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+.stat-card {
+    background: var(--card-bg);
+    border-radius: 14px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 14px rgba(26,115,232,.1);
+    border-left: 5px solid var(--primary);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    transition: transform .2s, box-shadow .2s;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 22px rgba(26,115,232,.18);
+}
+
+.stat-card .stat-icon {
+    font-size: 2.2rem;
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: #e3f2fd;
+}
+
+.stat-card .stat-info h3 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--primary);
+    line-height: 1;
+}
+
+.stat-card .stat-info p {
+    font-size: .8rem;
+    color: var(--muted);
+    font-weight: 600;
+    margin-top: .2rem;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+}
+
+/* ---- QUICK ACTIONS ---- */
+.quick-actions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.action-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .5rem;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    color: #fff;
+    text-decoration: none;
+    padding: 1.25rem 1rem;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: .85rem;
+    text-align: center;
+    transition: transform .2s, box-shadow .2s;
+    box-shadow: 0 3px 10px rgba(26,115,232,.3);
+}
+
+.action-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(26,115,232,.4);
+    color: #fff;
+    text-decoration: none;
+}
+
+.action-btn .action-icon {
+    font-size: 1.6rem;
+}
+
+/* ---- FORMS ---- */
+.hms-form .form-label {
+    font-weight: 700;
+    font-size: .875rem;
+    color: var(--text);
+    margin-bottom: .35rem;
+}
+
+.hms-form .form-control,
+.hms-form .form-select {
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    padding: .6rem .9rem;
+    font-size: .9rem;
+    font-family: 'Nunito', sans-serif;
+    transition: border-color .2s, box-shadow .2s;
+    background: #fafbff;
+}
+
+.hms-form .form-control:focus,
+.hms-form .form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(26,115,232,.15);
+    outline: none;
+    background: #fff;
+}
+
+.btn-primary-hms {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: .65rem 2rem;
+    font-weight: 700;
+    font-size: .95rem;
+    font-family: 'Nunito', sans-serif;
+    cursor: pointer;
+    transition: opacity .2s, transform .2s;
+    box-shadow: 0 3px 10px rgba(26,115,232,.3);
+}
+
+.btn-primary-hms:hover {
+    opacity: .9;
+    transform: translateY(-1px);
+}
+
+/* ---- TABLE ---- */
+.hms-table-wrap {
+    overflow-x: auto;
+    border-radius: 10px;
+}
+
+.hms-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .9rem;
+}
+
+.hms-table thead tr {
+    background: linear-gradient(135deg, var(--secondary), var(--primary));
+    color: #fff;
+}
+
+.hms-table thead th {
+    padding: .85rem 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: .78rem;
+    letter-spacing: .6px;
+    white-space: nowrap;
+}
+
+.hms-table tbody tr {
+    border-bottom: 1px solid var(--border);
+    transition: background .15s;
+}
+
+.hms-table tbody tr:hover {
+    background: #f0f6ff;
+}
+
+.hms-table tbody td {
+    padding: .8rem 1rem;
+    color: var(--text);
+    vertical-align: middle;
+}
+
+.hms-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+/* ---- BADGE ---- */
+.badge-gender {
+    display: inline-block;
+    padding: .2rem .65rem;
+    border-radius: 30px;
+    font-size: .75rem;
+    font-weight: 700;
+}
+
+.badge-male   { background: #e3f2fd; color: #1565c0; }
+.badge-female { background: #fce4ec; color: #880e4f; }
+
+/* ---- ALERT ---- */
+.hms-alert {
+    border-radius: 10px;
+    padding: .85rem 1.1rem;
+    margin-bottom: 1.25rem;
+    font-weight: 600;
+    font-size: .88rem;
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.hms-alert-danger  { background: #ffebee; color: var(--danger); border: 1px solid #ffcdd2; }
+.hms-alert-success { background: #e8f5e9; color: var(--success); border: 1px solid #c8e6c9; }
+
+/* ---- LOGIN PAGE ---- */
+.login-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--secondary) 0%, var(--primary) 40%, var(--accent) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.login-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 2.5rem 2.25rem;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 20px 60px rgba(13,71,161,.35);
+}
+
+.login-card .login-logo {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.login-card .login-logo .logo-icon {
+    font-size: 3rem;
+    display: block;
+}
+
+.login-card .login-logo h1 {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--secondary);
+    margin-top: .4rem;
+}
+
+.login-card .login-logo p {
+    color: var(--muted);
+    font-size: .83rem;
+}
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 600px) {
+    .hms-navbar { padding: 0 1rem; }
+    .hms-navbar .nav-links { gap: .1rem; }
+    .hms-navbar .nav-links a { padding: .35rem .6rem; font-size: .8rem; }
+    .stats-grid { grid-template-columns: 1fr 1fr; }
+    .quick-actions { grid-template-columns: 1fr 1fr; }
+}
